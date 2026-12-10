@@ -1954,6 +1954,16 @@
       message.className = "form-message error";
     }
 
+    function trackLeadEvent(leadData) {
+      if (typeof window.fbq === "function") {
+        window.fbq("track", "Lead", {
+          content_name: EVENT_TITLE,
+          content_category: leadData.sector || "Evento en vivo",
+          status: "confirmed"
+        });
+      }
+    }
+
     form.addEventListener("submit", function (event) {
       event.preventDefault();
 
@@ -2002,6 +2012,8 @@
         showError("Debes aceptar la Política de Privacidad para continuar.");
         return;
       }
+
+      trackLeadEvent(data);
 
       try {
         localStorage.setItem(
