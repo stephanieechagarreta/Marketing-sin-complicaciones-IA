@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,11 +11,13 @@
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="shortcut icon" type="image/png" href="assets/favicon.png">
 
-  <meta name="description" content="Reinvéntate después de los +50. Descubre cómo aprovechar el marketing y la inteligencia artificial para impulsar nuevas oportunidades.">
+  <meta name="description"
+    content="Reinvéntate después de los +50. Descubre cómo aprovechar el marketing y la inteligencia artificial para impulsar nuevas oportunidades.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
 
   <style>
     :root {
@@ -29,7 +32,7 @@
       --text: #26334D;
       --muted: #556581;
       --border: #DCE4EF;
-      --shadow: 0 15px 45px rgba(1,27,114,.10);
+      --shadow: 0 15px 45px rgba(1, 27, 114, .10);
       --radius: 22px;
     }
 
@@ -60,7 +63,9 @@
       text-decoration: none;
     }
 
-    button, input, select {
+    button,
+    input,
+    select {
       font: inherit;
     }
 
@@ -89,7 +94,7 @@
       align-items: center;
       justify-content: center;
       gap: 10px;
-      border-bottom: 1px solid rgba(255,255,255,.12);
+      border-bottom: 1px solid rgba(255, 255, 255, .12);
     }
 
     .countdown-timer {
@@ -105,9 +110,9 @@
 
     .hero {
       background:
-        linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px),
-        linear-gradient(180deg, rgba(255,255,255,.045) 1px, transparent 1px),
-        radial-gradient(circle at 82% 22%, rgba(103,201,186,.22), transparent 34%),
+        linear-gradient(90deg, rgba(255, 255, 255, .045) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(255, 255, 255, .045) 1px, transparent 1px),
+        radial-gradient(circle at 82% 22%, rgba(103, 201, 186, .22), transparent 34%),
         linear-gradient(125deg, #00124D 0%, #011B72 52%, #024AA3 100%);
       background-size: 56px 56px, 56px 56px, auto, auto;
       color: var(--white);
@@ -132,9 +137,9 @@
     }
 
     .reset-registration-link {
-      background: rgba(255,255,255,.12);
+      background: rgba(255, 255, 255, .12);
       color: var(--white);
-      border: 1px solid rgba(255,255,255,.25);
+      border: 1px solid rgba(255, 255, 255, .25);
       border-radius: 999px;
       padding: 7px 14px;
       font-size: 12px;
@@ -148,7 +153,7 @@
     }
 
     .reset-registration-link:hover {
-      background: rgba(255,255,255,.22);
+      background: rgba(255, 255, 255, .22);
     }
 
     .hero-grid {
@@ -164,7 +169,7 @@
       font-size: 12px;
       font-weight: 800;
       letter-spacing: 1.2px;
-      color: rgba(255,255,255,.85);
+      color: rgba(255, 255, 255, .85);
       text-transform: uppercase;
       margin-bottom: 14px;
     }
@@ -191,14 +196,14 @@
 
     .hero-description {
       font-size: 15px;
-      color: rgba(255,255,255,.88);
+      color: rgba(255, 255, 255, .88);
       max-width: 560px;
       margin-bottom: 24px;
     }
 
     .event-box {
       background: rgba(1, 16, 68, .72);
-      border: 1px solid rgba(255,255,255,.18);
+      border: 1px solid rgba(255, 255, 255, .18);
       border-radius: 14px;
       padding: 18px 20px;
       max-width: 560px;
@@ -237,7 +242,7 @@
 
     .mini-speaker-card {
       background: rgba(1, 16, 68, .72);
-      border: 1px solid rgba(255,255,255,.18);
+      border: 1px solid rgba(255, 255, 255, .18);
       border-radius: 14px;
       padding: 16px;
       color: var(--white);
@@ -275,7 +280,7 @@
 
     .mini-speaker-bio {
       font-size: 12px;
-      color: rgba(255,255,255,.8);
+      color: rgba(255, 255, 255, .8);
       line-height: 1.5;
     }
 
@@ -286,8 +291,8 @@
       color: var(--navy);
       padding: 32px;
       border-radius: 22px;
-      box-shadow: 0 25px 65px rgba(0,0,0,.35);
-      border: 1px solid rgba(255,255,255,.45);
+      box-shadow: 0 25px 65px rgba(0, 0, 0, .35);
+      border: 1px solid rgba(255, 255, 255, .45);
       position: relative;
     }
 
@@ -416,7 +421,7 @@
     .field select:focus {
       outline: none;
       border-color: var(--blue);
-      box-shadow: 0 0 0 3px rgba(2,114,208,.14);
+      box-shadow: 0 0 0 3px rgba(2, 114, 208, .14);
     }
 
     .field input::placeholder {
@@ -801,7 +806,7 @@
     }
 
     .speakers .section-heading p {
-      color: rgba(255,255,255,.82);
+      color: rgba(255, 255, 255, .82);
     }
 
     .speaker-grid {
@@ -913,7 +918,7 @@
 
     .final-cta p {
       font-size: 15px;
-      color: rgba(255,255,255,.85);
+      color: rgba(255, 255, 255, .85);
       margin-bottom: 25px;
     }
 
@@ -954,7 +959,7 @@
     }
 
     footer p {
-      color: rgba(255,255,255,.75);
+      color: rgba(255, 255, 255, .75);
       font-size: 13px;
       max-width: 720px;
       margin: 0 auto;
@@ -992,7 +997,7 @@
       width: 100%;
       border-radius: 18px;
       padding: 30px;
-      box-shadow: 0 25px 60px rgba(0,0,0,.3);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, .3);
     }
 
     .modal-card h3 {
@@ -1085,6 +1090,26 @@
       }
     }
   </style>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+        n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1665537571602644');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1665537571602644&ev=PageView&noscript=1" /></noscript>
+  <!-- End Meta Pixel Code -->
 </head>
 
 <body>
@@ -1104,18 +1129,10 @@
 
         <div class="hero-brand-bar">
           <a href="#" aria-label="Inicio - Luis Antonio Yánez">
-            <img
-              src="assets/logo-lay.png"
-              alt="Luis Antonio Yánez"
-              class="logo"
-            >
+            <img src="assets/logo-lay.png" alt="Luis Antonio Yánez" class="logo">
           </a>
 
-          <button
-            type="button"
-            class="reset-registration-link"
-            id="resetRegistrationBtn"
-          >
+          <button type="button" class="reset-registration-link" id="resetRegistrationBtn">
             Registrar otra persona
           </button>
         </div>
@@ -1161,11 +1178,7 @@
             <div class="confirmed-speakers-row" id="confirmedSpeakersRow">
               <article class="mini-speaker-card">
                 <div class="mini-speaker-head">
-                  <img
-                    src="assets/cesar-mora.jpg"
-                    alt="César Mora"
-                    class="mini-speaker-photo"
-                  >
+                  <img src="assets/cesar-mora.jpg" alt="César Mora" class="mini-speaker-photo">
                   <div>
                     <div class="mini-speaker-name">César Mora</div>
                     <div class="mini-speaker-role">MENTOR DE EMPRESAS</div>
@@ -1179,11 +1192,7 @@
 
               <article class="mini-speaker-card">
                 <div class="mini-speaker-head">
-                  <img
-                    src="assets/carlos-ia.jpg"
-                    alt="Carlos IA"
-                    class="mini-speaker-photo"
-                  >
+                  <img src="assets/carlos-ia.jpg" alt="Carlos IA" class="mini-speaker-photo">
                   <div>
                     <div class="mini-speaker-name">Carlos IA</div>
                     <div class="mini-speaker-role">EXPERTO EN IA</div>
@@ -1213,18 +1222,8 @@
                 <div class="instructors-box" aria-label="Ponentes: César Mora y Carlos IA">
                   <span class="instructors-label">Tus expertos</span>
                   <div class="instructors-avatars">
-                    <img
-                      src="assets/cesar-mora.jpg"
-                      alt="César Mora"
-                      class="mini-avatar-img"
-                      title="César Mora"
-                    >
-                    <img
-                      src="assets/carlos-ia.jpg"
-                      alt="Carlos IA"
-                      class="mini-avatar-img"
-                      title="Carlos IA"
-                    >
+                    <img src="assets/cesar-mora.jpg" alt="César Mora" class="mini-avatar-img" title="César Mora">
+                    <img src="assets/carlos-ia.jpg" alt="Carlos IA" class="mini-avatar-img" title="Carlos IA">
                   </div>
                 </div>
               </div>
@@ -1234,13 +1233,7 @@
                 <!-- Campo antispam invisible -->
                 <div class="website-field" aria-hidden="true">
                   <label for="website">No completar</label>
-                  <input
-                    type="text"
-                    id="website"
-                    name="website"
-                    tabindex="-1"
-                    autocomplete="off"
-                  >
+                  <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
                 </div>
 
                 <div class="hero-form-grid">
@@ -1249,56 +1242,30 @@
                     <label for="nombre">
                       Nombre completo <span>*</span>
                     </label>
-                    <input
-                      type="text"
-                      id="nombre"
-                      name="nombre"
-                      placeholder="Escribe tu nombre y apellido"
-                      autocomplete="name"
-                      maxlength="150"
-                      required
-                    >
+                    <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre y apellido"
+                      autocomplete="name" maxlength="150" required>
                   </div>
 
                   <div class="field full">
                     <label for="correo">
                       Correo electrónico <span>*</span>
                     </label>
-                    <input
-                      type="email"
-                      id="correo"
-                      name="correo"
-                      placeholder="tunombre@correo.com"
-                      autocomplete="email"
-                      maxlength="254"
-                      required
-                    >
+                    <input type="email" id="correo" name="correo" placeholder="tunombre@correo.com" autocomplete="email"
+                      maxlength="254" required>
                   </div>
 
                   <div class="field">
                     <label for="cedula">
                       Cédula <span>*</span>
                     </label>
-                    <input
-                      type="text"
-                      id="cedula"
-                      name="cedula"
-                      placeholder="Ej. V-12345678"
-                      maxlength="25"
-                      required
-                    >
+                    <input type="text" id="cedula" name="cedula" placeholder="Ej. V-12345678" maxlength="25" required>
                   </div>
 
                   <div class="field">
                     <label for="fecha_nacimiento">
                       Fecha de nacimiento <span>*</span>
                     </label>
-                    <input
-                      type="date"
-                      id="fecha_nacimiento"
-                      name="fecha_nacimiento"
-                      required
-                    >
+                    <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required>
                   </div>
 
                   <div class="field">
@@ -1360,26 +1327,19 @@
                 </div>
 
                 <div class="privacy-check">
-                  <input
-                    type="checkbox"
-                    id="consentimiento"
-                    required
-                  >
+                  <input type="checkbox" id="consentimiento" required>
 
                   <label for="consentimiento">
                     Acepto la
                     <button type="button" class="privacy-link-btn" id="openPrivacyBtn">
                       Política de Privacidad
                     </button>
-                    y autorizo el tratamiento de mis datos para gestionar mi inscripción y recibir información del encuentro.
+                    y autorizo el tratamiento de mis datos para gestionar mi inscripción y recibir información del
+                    encuentro.
                   </label>
                 </div>
 
-                <button
-                  type="submit"
-                  class="submit-button"
-                  id="submitButton"
-                >
+                <button type="submit" class="submit-button" id="submitButton">
                   <span>QUIERO MI LUGAR EN EL ENCUENTRO</span>
                   <span aria-hidden="true">→</span>
                 </button>
@@ -1388,12 +1348,7 @@
                   Regístrate para recibir la información de acceso al encuentro.
                 </p>
 
-                <div
-                  id="formMessage"
-                  class="form-message"
-                  role="status"
-                  aria-live="polite"
-                ></div>
+                <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
 
               </form>
             </div>
@@ -1429,21 +1384,13 @@
                   <span class="access-link-url" id="meetUrlText">
                     https://meet.google.com/rpi-zxhm-iuj
                   </span>
-                  <button
-                    type="button"
-                    class="copy-link-btn"
-                    id="copyMeetBtn"
-                  >
+                  <button type="button" class="copy-link-btn" id="copyMeetBtn">
                     Copiar enlace
                   </button>
                 </div>
 
-                <a
-                  href="https://meet.google.com/rpi-zxhm-iuj"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="go-live-button"
-                >
+                <a href="https://meet.google.com/rpi-zxhm-iuj" target="_blank" rel="noopener noreferrer"
+                  class="go-live-button">
                   <span>IR AL ENLACE DEL TALLER</span>
                   <span class="go-live-arrow" aria-hidden="true">→</span>
                 </a>
@@ -1455,29 +1402,17 @@
               </div>
 
               <div class="calendar-buttons-grid">
-                <a
-                  href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Live+%7C+Marketing+%2B+IA%3A+Nuevas+oportunidades+despu%C3%A9s+de+los+%2B50&dates=20261215T230000Z/20261216T000000Z&details=Martes%2C+15+de+diciembre+%C2%B7+7%3A00+%E2%80%93+8%3A00+p.+m.+%28Hora+de+Venezuela%29.%0AEnlace+de+la+videollamada+Google+Meet%3A+https%3A%2F%2Fmeet.google.com%2Frpi-zxhm-iuj&location=https://meet.google.com/rpi-zxhm-iuj"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="cal-btn"
-                >
+                <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Live+%7C+Marketing+%2B+IA%3A+Nuevas+oportunidades+despu%C3%A9s+de+los+%2B50&dates=20261215T230000Z/20261216T000000Z&details=Martes%2C+15+de+diciembre+%C2%B7+7%3A00+%E2%80%93+8%3A00+p.+m.+%28Hora+de+Venezuela%29.%0AEnlace+de+la+videollamada+Google+Meet%3A+https%3A%2F%2Fmeet.google.com%2Frpi-zxhm-iuj&location=https://meet.google.com/rpi-zxhm-iuj"
+                  target="_blank" rel="noopener noreferrer" class="cal-btn">
                   Google Calendar
                 </a>
 
-                <button
-                  type="button"
-                  class="cal-btn"
-                  id="downloadIcsBtn"
-                >
+                <button type="button" class="cal-btn" id="downloadIcsBtn">
                   Apple Calendar
                 </button>
 
-                <a
-                  href="https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=Live+%7C+Marketing+%2B+IA%3A+Nuevas+oportunidades+despu%C3%A9s+de+los+%2B50&startdt=2026-12-15T23:00:00Z&enddt=2026-12-16T00:00:00Z&body=Martes%2C+15+de+diciembre+%C2%B7+7%3A00+%E2%80%93+8%3A00+p.+m.+%28Hora+de+Venezuela%29.%0AEnlace+de+la+videollamada+Google+Meet%3A+https%3A%2F%2Fmeet.google.com%2Frpi-zxhm-iuj&location=https://meet.google.com/rpi-zxhm-iuj"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="cal-btn"
-                >
+                <a href="https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=Live+%7C+Marketing+%2B+IA%3A+Nuevas+oportunidades+despu%C3%A9s+de+los+%2B50&startdt=2026-12-15T23:00:00Z&enddt=2026-12-16T00:00:00Z&body=Martes%2C+15+de+diciembre+%C2%B7+7%3A00+%E2%80%93+8%3A00+p.+m.+%28Hora+de+Venezuela%29.%0AEnlace+de+la+videollamada+Google+Meet%3A+https%3A%2F%2Fmeet.google.com%2Frpi-zxhm-iuj&location=https://meet.google.com/rpi-zxhm-iuj"
+                  target="_blank" rel="noopener noreferrer" class="cal-btn">
                   Outlook
                 </a>
               </div>
@@ -1622,11 +1557,7 @@
         <div class="speaker-grid">
 
           <article class="speaker-card">
-            <img
-              src="assets/cesar-mora.jpg"
-              alt="César Mora"
-              class="speaker-photo"
-            >
+            <img src="assets/cesar-mora.jpg" alt="César Mora" class="speaker-photo">
 
             <h3>César Mora</h3>
 
@@ -1642,11 +1573,7 @@
           </article>
 
           <article class="speaker-card">
-            <img
-              src="assets/carlos-ia.jpg"
-              alt="Carlos IA"
-              class="speaker-photo"
-            >
+            <img src="assets/carlos-ia.jpg" alt="Carlos IA" class="speaker-photo">
 
             <h3>Carlos IA</h3>
 
@@ -1744,18 +1671,10 @@
   <footer id="privacidad">
     <div class="container">
 
-      <img
-        src="assets/logo-lay.png"
-        alt="Luis Antonio Yánez"
-        class="footer-logo"
-      >
+      <img src="assets/logo-lay.png" alt="Luis Antonio Yánez" class="footer-logo">
 
-      <a
-        class="social-link"
-        href="https://www.instagram.com/luis.antonioyanez/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
+      <a class="social-link" href="https://www.instagram.com/luis.antonioyanez/" target="_blank"
+        rel="noopener noreferrer">
         SÍGUENOS EN INSTAGRAM
       </a>
 
@@ -1773,13 +1692,7 @@
   </footer>
 
   <!-- MODAL AVISO DE PRIVACIDAD -->
-  <div
-    class="modal-backdrop"
-    id="privacyModal"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="privacyModalTitle"
-  >
+  <div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle">
     <div class="modal-card">
       <h3 id="privacyModalTitle">Política de Privacidad</h3>
       <p>
@@ -1938,7 +1851,7 @@
     function showFormView() {
       try {
         localStorage.removeItem(STORAGE_KEY);
-      } catch (e) {}
+      } catch (e) { }
 
       heroEyebrow.textContent = defaultHeroContent.eyebrow;
       heroTitle.innerHTML = defaultHeroContent.title;
@@ -1959,7 +1872,7 @@
       if (saved && saved.confirmed) {
         showConfirmedView(saved.nombre || "", false);
       }
-    } catch (e) {}
+    } catch (e) { }
 
     /* =====================================
        COPIAR ENLACE Y DESCARGAR .ICS (APPLE CALENDAR)
@@ -2095,7 +2008,7 @@
           STORAGE_KEY,
           JSON.stringify({ confirmed: true, nombre: data.nombre })
         );
-      } catch (e) {}
+      } catch (e) { }
 
       form.reset();
       birthDate.max = getLocalTodayString();
@@ -2104,4 +2017,5 @@
   </script>
 
 </body>
+
 </html>
